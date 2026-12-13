@@ -3,13 +3,14 @@ using EmployeeManagerApp.Models;
 
 namespace EmployeeManagerApp.Data
 {
-    public class ApplicationDbContext: DbContext
+    public class ApplicationDbContext : DbContext
     {
         public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options)
             : base(options)
         {
-
         }
-        public DbSet<Employee> Employees { get; set; }
+
+        public DbSet<Employee> Employees { get; set; } = default!;
+        public DbSet<Equipment> Equipment { get; set; } = default!;
     }
 }

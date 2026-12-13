@@ -1,4 +1,5 @@
 ﻿using System;
+using System.ComponentModel.DataAnnotations.Schema;
 using System.ComponentModel.DataAnnotations;
 
 namespace EmployeeManagerApp.Models
@@ -13,7 +14,7 @@ namespace EmployeeManagerApp.Models
         [Required]
         public string Department { get; set; }
 
-        [Range(1, 1000000)]
+        [Column(TypeName = "decimal(18,2)")]
         public decimal Salary { get; set; }
 
         // --- NEW BUSINESS LOGIC FOR TESTING ---
